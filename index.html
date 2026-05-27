@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SESI Elevador - Controle de Carga</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="elevator-container">
+        <img src="sesi.jpg" alt="Logo SESI" class="logo-sesi">
+        
+        <h2>SESI Elevador</h2>
+        <p>Monitoramento de Carga</p>
+        
+        <div class="display-panel">
+            <span id="peso-atual">0</span> kg
+        </div>
+
+        <div id="alerta-sobrecarga" class="alert hidden">
+            ⚠️ SOBRECARGA<br> Elevador Bloqueado
+        </div>
+
+        <div class="controls">
+            <button id="btn-adicionar" onclick="adicionarCarga()">Adicionar 100kg</button>
+            <button id="btn-resetar" onclick="resetarElevador()">Limpar</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
